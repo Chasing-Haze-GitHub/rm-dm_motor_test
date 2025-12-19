@@ -1,0 +1,11 @@
+{
+    "task.autoDetect": "off",
+    "cmake.configureOnOpen": true,
+    "files.associations": {
+        "fstream": "cpp"
+    },
+    // "editor.formatOnSave": true,
+    // "[c]": {
+    //     "editor.formatOnSave": false
+    // }
+}
